@@ -43,3 +43,4 @@ Audit fait le 16/12/2026, sans rien modifier.
 - Problème : c'est pour ça que .env, target/ et le .bak ont été commités.
 - Solution : ajouter un .gitignore.
 
+- 15h57 Secret .env retiré de tout l'historique avec git filter-repo. Tous les hash sauf le premier ont changé. git log --all -- .env ne renvoie plus rien.
